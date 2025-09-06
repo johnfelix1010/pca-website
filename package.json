@@ -1,0 +1,21 @@
+{
+  "name": "cricket-association-website",
+  "version": "1.0.0",
+  "description": "A website for the cricket association to provide information and updates.",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "live-server src",
+    "build": "echo 'Build process not defined yet.'"
+  },
+  "keywords": [
+    "cricket",
+    "association",
+    "website"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  }
+}
